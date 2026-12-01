@@ -1,0 +1,7 @@
+Adicione este bloco DENTRO de match /databases/{database}/documents nas regras existentes, sem apagar as regras do assistente adulto:
+
+match /assistentesKids/{uid} {
+  allow read, write: if request.auth != null && request.auth.uid == uid;
+}
+
+Confira que nenhuma regra mais ampla concede acesso indevido. Use conta separada supervisionada, se compatível com login Google. Não use a conta adulta no celular da criança.
